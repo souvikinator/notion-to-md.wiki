@@ -1,3 +1,5 @@
+<img src="https://imgur.com/WgXdz9r.png" width="60%" />
+
 Welcome to the notion-to-md wiki!
 
 ## What is notion-to-md?
