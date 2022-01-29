@@ -2,7 +2,7 @@
 
 This is how the notion page looks for this example:
 
-<img src="https://imgur.com/O6bKCmH.png" alt="output" width="40%" />
+<img src="https://imgur.com/O6bKCmH.png" alt="output" width="60%" />
 
 ```js
 const { Client } = require("@notionhq/client");
@@ -30,7 +30,7 @@ const n2m = new NotionToMarkdown({ notionClient: notion });
 
 **Output:**
 
-<img src="https://imgur.com/XrUYrZ0.png" alt="output" width="40%" />
+<img src="https://imgur.com/XrUYrZ0.png" alt="output" width="60%" />
 
 
 ***
