@@ -2,7 +2,7 @@
 
 This is how the notion page looks for this example:
 
-<img src="https://imgur.com/O6bKCmH.png" alt="output" width="60%" />
+<img src="https://imgur.com/O6bKCmH.png" alt="output" width="40%" />
 
 ```js
 const { Client } = require("@notionhq/client");
@@ -30,16 +30,7 @@ const n2m = new NotionToMarkdown({ notionClient: notion });
 
 **Output:**
 
-<img src="https://imgur.com/XrUYrZ0.png" alt="output" width="60%" />
-
-### table in notion: 
-
-![table-md](https://user-images.githubusercontent.com/64456160/150934610-f1c9b569-255f-4b7d-b8c3-2b33fddf55bd.png)
-
-### notion-to-md output:
-
-![table-md](https://user-images.githubusercontent.com/64456160/150934551-4764c27d-ca39-4c07-a340-8fcd576f8b8c.png)
-
+<img src="https://imgur.com/XrUYrZ0.png" alt="output" width="40%" />
 
 
 ***
