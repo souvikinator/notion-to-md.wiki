@@ -1,6 +1,18 @@
+## `NotionToMarkdown(notionClient,config)`
+
+`config` contains options for extended functionalities. 
+
+```json
+config:{
+   saveChildPage: boolean, // default: false
+   saveToDir: string // default: current directory
+}
+```
+
+
 ## `toMarkdownString(mdBlock[])`
 
-- takes output of `pageToMarkdown` or `blocksToMarkdown` as argument
+- takes the output of `pageToMarkdown` or `blocksToMarkdown` as an argument
 - converts to markdown string.
 
 
