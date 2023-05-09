@@ -2,10 +2,9 @@
 
 `config` contains options for extended functionalities. 
 
-```json
+```javascript
 config:{
-   saveChildPage: boolean, // default: false
-   saveToDir: string // default: current directory
+   separateChildPage: boolean, // default: false
 }
 ```
 
@@ -13,7 +12,27 @@ config:{
 ## `toMarkdownString(mdBlock[])`
 
 - takes the output of `pageToMarkdown` or `blocksToMarkdown` as an argument
-- converts to markdown string.
+- converts to markdown string of object
+- `parent` property contains the target page markdown string.
+- if `separateChildPage` is enabled in `config` then all the child pages content are added corresponding to their title in the same object.
+
+for (`separateChildPage=false`):
+
+![image](https://github.com/souvikinator/notion-to-md/assets/64456160/a4e8cde0-4151-4a7d-96e8-6f1a29d63fd5)
+
+output:
+
+![image](https://github.com/souvikinator/notion-to-md/assets/64456160/bb717e06-2c43-4efb-a4e5-569517f752de)
+
+for (`separateChildPage=true`):
+
+![image](https://github.com/souvikinator/notion-to-md/assets/64456160/2be5a48d-90e8-4db2-8d9f-3856fcdfbb1c)
+
+![image](https://github.com/souvikinator/notion-to-md/assets/64456160/d89bd653-b378-4961-8b63-8d3a0825dc66)
+
+output:
+
+![image](https://github.com/souvikinator/notion-to-md/assets/64456160/933da2ee-73be-4507-8bb8-8d48aa227510)
 
 
 ***
