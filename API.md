@@ -5,9 +5,12 @@
 ```javascript
 config:{
    separateChildPage: boolean, // default: false
+   parseChildPages: boolean // default: true
 }
 ```
 
+- `separateChildPage`: enable to separate child page content from the parent page content
+- `parseChildPages` : disable to ignore child pages during fetching and parsing 
 
 ## `toMarkdownString(mdBlock[])`
 
